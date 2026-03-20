@@ -1,0 +1,14 @@
+C:\Users\keris\source\repos\PROG_PART1\PROG_PART1\obj\Debug\net10.0\PROG_PART1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\keris\source\repos\PROG_PART1\PROG_PART1\obj\Debug\net10.0\PROG_PART1.AssemblyInfoInputs.cache
+C:\Users\keris\source\repos\PROG_PART1\PROG_PART1\obj\Debug\net10.0\PROG_PART1.AssemblyInfo.cs
+C:\Users\keris\source\repos\PROG_PART1\PROG_PART1\obj\Debug\net10.0\PROG_PART1.csproj.CoreCompileInputs.cache
+C:\Users\keris\source\repos\PROG_PART1\PROG_PART1\bin\Debug\net10.0\PROG_PART1.exe
+C:\Users\keris\source\repos\PROG_PART1\PROG_PART1\bin\Debug\net10.0\PROG_PART1.deps.json
+C:\Users\keris\source\repos\PROG_PART1\PROG_PART1\bin\Debug\net10.0\PROG_PART1.runtimeconfig.json
+C:\Users\keris\source\repos\PROG_PART1\PROG_PART1\bin\Debug\net10.0\PROG_PART1.dll
+C:\Users\keris\source\repos\PROG_PART1\PROG_PART1\bin\Debug\net10.0\PROG_PART1.pdb
+C:\Users\keris\source\repos\PROG_PART1\PROG_PART1\obj\Debug\net10.0\PROG_PART1.dll
+C:\Users\keris\source\repos\PROG_PART1\PROG_PART1\obj\Debug\net10.0\refint\PROG_PART1.dll
+C:\Users\keris\source\repos\PROG_PART1\PROG_PART1\obj\Debug\net10.0\PROG_PART1.pdb
+C:\Users\keris\source\repos\PROG_PART1\PROG_PART1\obj\Debug\net10.0\PROG_PART1.genruntimeconfig.cache
+C:\Users\keris\source\repos\PROG_PART1\PROG_PART1\obj\Debug\net10.0\ref\PROG_PART1.dll
